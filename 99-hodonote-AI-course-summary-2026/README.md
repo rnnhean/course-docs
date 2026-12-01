@@ -6,7 +6,7 @@
 > **课程清单**：**130 门**（极客时间 29 门：15 门训练营 + 14 门其他课程；其他机构 101 门）。  
 > **链接覆盖**：有官网详情页 **89** 门；有大纲页 **20** 门；两者都有 **16** 门。  
 > **几米课堂核对**：收录 **102** 门；目录全量吻合 **7** 门，部分吻合 **10** 门，待核验 **45** 门，可能相关 **40** 门，未收录 **28** 门。  
-> **linux.do 网盘**：记录 **6** 门（目录吻合 **2** 门，标题吻合/目录未展示 **4** 门）。  
+> **linux.do 网盘**：记录 **19** 门（目录吻合 **8** 门，标题吻合/目录未展示 **11** 门）。  
 > **说明**：频道是课程拼课 / 转售推广号，非课程官方；同一课程的多期更新已合并。本文只做信息汇总与链接核对。  
 
 > **核对强度**：102 门在几米课堂找到的课程均拉取了几米目录，并按一级＋二级章节与官网正文/大纲比对；其中 15 门极客时间主课另做人工逐门核对。标 `未检索到` 的 28 门是搜索未返回候选（已用简化关键词补搜），**没有拉取目录**，不等于几米课堂一定没有。官网大纲为图片的，已对能取到的页面图片做识别（如 42、33），但部分官方大纲在第三方文档或图片中，未能完全展开。  
@@ -34,7 +34,7 @@
 | AI 投资实战营 | 极客时间 | [链接](https://u.geekbang.org/subject/38) | [链接](https://a.gktime.link/s/KN3Bqp3) | [链接](https://jimikt.com/course/b1821a69) | — | — | ⚠️ 部分吻合（人工核对） | 人工核对（覆盖 前 5/6 周）：目录第一周～第五周与官网六部分投资体系的前五周一致 |
 | Agentic AI 产品训练营 | 极客时间 | [链接](https://u.geekbang.org/subject/32) | —（未找到） | [链接](https://jimikt.com/course/8f0632b7) | [1](https://linux.do/t/topic/3118190)（标题相近，目录未展示） | [1](https://pan.quark.cn/s/1db0f27265b7) | ✅ 目录吻合（人工核对） | 人工核对（覆盖 8/8 周）：目录 Week 1～Week 8 与官网八周大纲逐周一致 |
 | AI 业务流架构师训练营 | 极客时间 | [链接](https://u.geekbang.org/subject/24/1011201) | —（未找到） | [链接](https://jimikt.com/course/3e5c05bb) | [1](https://linux.do/t/topic/2737319)（目录吻合） | [1](https://pan.quark.cn/s/0d85eafa03d5) | ⚠️ 部分吻合（人工核对） | 人工核对（覆盖 仅第一篇）：目录 OpenClaw 方法论、云端部署、微信/飞书集成等章节与官网第一篇一致 |
-| AI 量化交易训练营 | 极客时间 | [链接](https://u.geekbang.org/subject/22) | [链接](https://s.weibanh5.cn/Kq4Z2lQ) | [链接](https://jimikt.com/course/a10b7fa9) | [1](https://linux.do/t/topic/2729100)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/acd2cd979d46) | ⚠️ 部分吻合（人工核对） | 人工核对（覆盖 前 8/12 周）：目录第一周～第八周与官网 12 周大纲前八周一致 |
+| AI 量化交易训练营 | 极客时间 | [链接](https://u.geekbang.org/subject/22) | [链接](https://s.weibanh5.cn/Kq4Z2lQ) | [链接](https://jimikt.com/course/a10b7fa9) | [1](https://linux.do/t/topic/2729100)<br>[2](https://linux.do/t/topic/2694723)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/acd2cd979d46)<br>[2](https://pan.quark.cn/s/a92f406cfb92) | ⚠️ 部分吻合（人工核对） | 人工核对（覆盖 前 8/12 周）：目录第一周～第八周与官网 12 周大纲前八周一致 |
 | 多模态大模型训练营 | 极客时间 | [链接](https://u.geekbang.org/subject/15/1010691) | —（未找到） | [链接](https://jimikt.com/course/3ee85bca) | [1](https://linux.do/t/topic/2747962)<br>[2](https://linux.do/t/topic/1962238)（目录吻合） | [1](https://pan.quark.cn/s/3509986cf016)<br>[2](https://pan.quark.cn/s/81d3bdfd25cc) | ✅ 目录吻合（人工核对） | 人工核对（覆盖 13/13 周）：目录第 1～13 周与官网 13 周大纲逐周一致 |
 | AI 算法进阶训练营 | 极客时间 | [链接](https://u.geekbang.org/subject/aialg) | [链接](https://shimo.im/docs/dPkpd715XjCRJbkO/) | [链接](https://jimikt.com/course/f88db1ca) | — | — | ⚠️ 部分吻合（人工核对） | 人工核对（覆盖 从第 1 周起，未覆盖全部）：目录第 1 周起与官网 13 周算法大纲逐周一致 |
 | AI 编程实战营（陈天） | 极客时间 | [链接](https://u.geekbang.org/subject/18) | [链接](https://s.weiban99.cn/V9JvNaQ) | [链接](https://jimikt.com/course/fb906a0c) | — | — | ✅ 目录吻合（人工核对） | 人工核对（覆盖 8/8 周）：目录第 1～8 周与官网八周大纲逐周一致 |
@@ -47,17 +47,17 @@
 | Agentic AI 智能体开发行动营 | 极客时间 | — | — | [链接](https://jimikt.com/course/4f9f346b) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Agentic AI 智能体开发行动营；章节命中 5/67：04 《Agentic AI 智能体开发行动营》环境搭建完整指南1216.md.zip、04 《Agentic AI 智能体开发行动营》环境搭建完整指南.pdf |
 | 多 Agent 设计与工程化行动营 | 极客时间 | — | — | [链接](https://jimikt.com/course/5f07782a) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：多 Agent 设计与工程化行动营；目录未命中 |
 | Codex AI 工程交付行动营 | 极客时间 | — | — | [链接](https://jimikt.com/course/519261f7) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Codex AI 工程交付行动营；目录未命中 |
-| AIGC 应用实战营 | 极客时间 | [链接](https://u.geekbang.org/subject/aigc) | [链接](https://alidocs.dingtalk.com/i/p/KAO2RXDZE1VGZjEJBYmaEw0dK5Zk5mNA) | [链接](https://jimikt.com/course/7aeccd0d) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：AIGC应用实战营；章节命中 1/31：2. 提示词优化（.6.27直播）   42.mp4 |
+| AIGC 应用实战营 | 极客时间 | [链接](https://u.geekbang.org/subject/aigc) | [链接](https://alidocs.dingtalk.com/i/p/KAO2RXDZE1VGZjEJBYmaEw0dK5Zk5mNA) | [链接](https://jimikt.com/course/7aeccd0d) | [1](https://linux.do/t/topic/3035818)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/b81028b97182) | ⚠️ 已找到课程，目录未确认 | 几米标题：AIGC应用实战营；章节命中 1/31：2. 提示词优化（.6.27直播）   42.mp4 |
 | Agent 工程化与系统架构实践 | 极客时间 | [链接](https://time.geekbang.org/course/intro/101189901?tab=intro) | — | — | — | — | ❌ 未检索到（未核验） | 未检索到同名课程 |
 | 企业级 AI 研发与组织转型 | 极客时间 | [链接](https://time.geekbang.org/course/intro/101190201?tab=intro) | — | — | — | — | ❌ 未检索到（未核验） | 未检索到同名课程 |
 | Agent 数据、记忆与智能基础设施 | 极客时间 | [链接](https://time.geekbang.org/course/intro/101190801?tab=intro) | — | — | — | — | ❌ 未检索到（未核验） | 未检索到同名课程 |
 | 玩虾 60 讲：捕获 Agent 时代的商业红利 | 极客时间 | — | — | [链接](https://jimikt.com/course/1ac8f290) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：玩虾 60 讲：捕获 Agent 时代的商业红利；目录未命中 |
 | OpenClaw 核心原理与实战 | 极客时间 | — | — | [链接](https://jimikt.com/course/494933b3) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：OpenClaw 核心原理与实战；目录未命中 |
 | Agent Skill 重构传统 SOP | 极客时间 | — | — | [链接](https://jimikt.com/course/8b4ee72e) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Agent Skill 重构传统 SOP；目录未命中 |
-| Claude Code Skill 入门实战课 | 极客时间 | — | — | [链接](https://jimikt.com/course/0ae458ed) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Claude Code Skill入门实战课；目录未命中 |
-| Claude Code 企业级全链路开发实战 | 极客时间 | — | — | [链接](https://jimikt.com/course/72dde102) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Claude Code 企业级全链路开发实战；章节命中 2/70：04 11｜基础组件（下）：前端 UI 设计与前端基础组件.html、04 11｜基础组件（下）：前端 UI 设计与前端基础组件.mp3 |
-| Claude Code 工程化实战 | 极客时间 | — | — | [链接](https://jimikt.com/course/7368a30b) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Claude Code 工程化实战；目录未命中 |
-| Cursor 快速入门与实战 | 极客时间 | — | — | [链接](https://jimikt.com/course/e0db0125) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Cursor快速入门与实战；目录未命中 |
+| Claude Code Skill 入门实战课 | 极客时间 | — | — | [链接](https://jimikt.com/course/0ae458ed) | [1](https://linux.do/t/topic/3174180)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/7ca6701805ce) | ⚠️ 已找到课程，目录未确认 | 几米标题：Claude Code Skill入门实战课；目录未命中 |
+| Claude Code 企业级全链路开发实战 | 极客时间 | — | — | [链接](https://jimikt.com/course/72dde102) | [1](https://linux.do/t/topic/3195808)<br>[2](https://linux.do/t/topic/2924418)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/99a9994fab4a)<br>[2](https://pan.quark.cn/s/0df0e631131b) | ⚠️ 已找到课程，目录未确认 | 几米标题：Claude Code 企业级全链路开发实战；章节命中 2/70：04 11｜基础组件（下）：前端 UI 设计与前端基础组件.html、04 11｜基础组件（下）：前端 UI 设计与前端基础组件.mp3 |
+| Claude Code 工程化实战 | 极客时间 | — | — | [链接](https://jimikt.com/course/7368a30b) | [1](https://linux.do/t/topic/2752528)<br>[2](https://linux.do/t/topic/2738913)（目录吻合） | [1](https://pan.quark.cn/s/8775052928a7)<br>[2](https://pan.quark.cn/s/20d58bb68da1) | ⚠️ 已找到课程，目录未确认 | 几米标题：Claude Code 工程化实战；目录未命中 |
+| Cursor 快速入门与实战 | 极客时间 | — | — | [链接](https://jimikt.com/course/e0db0125) | [1](https://linux.do/t/topic/2738273)（目录吻合） | [1](https://pan.quark.cn/s/1cd997902533) | ⚠️ 已找到课程，目录未确认 | 几米标题：Cursor快速入门与实战；目录未命中 |
 
 ## 三、其他机构课程（101 门）
 
@@ -66,16 +66,16 @@
 | 课程 | 机构 | 官网详情页 | 大纲页（或详情页） | 几米课堂 | linux.do | 网盘 | 核对结果 | 说明 |
 |---|---|---|---|---|---|---|---|---|
 | 大模型极速就业班 | 尚硅谷 | [链接](https://www.atguigu.com/agent/) | — | — | — | — | ❌ 未检索到（未核验） | 未检索到同名课程 |
-| Harness & Hermes 多智能体开发特训营 | 慕课网 | [链接](https://class.imooc.com/sale/hagent) | — | [链接](https://jimikt.com/course/3642f9cb) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：【Harness&Hermes】多智能体开发特训营；章节命中 4/54：1-1 第1章 多智能体开发特训营--课程概述及学习安排、2-1 第1章 多模态多智能体前置基础串讲，了解Harness与Hermes |
-| AI Agent 企业应用全能实战 | 慕课网 | [链接](https://coding.imooc.com/class/986.html) | — | [链接](https://jimikt.com/course/33894501) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：AI Agent 企业应用全能实战；目录未命中 |
-| MCP+A2A 商业级多Agent全栈应用 | 慕课网 | [链接](https://coding.imooc.com/class/955.html) | — | [链接](https://jimikt.com/course/ec445663) | — | — | ⚠️ 候选课程，未确认 | 几米标题：MCP+A2A 从0到1构建类Manus多Agent全栈应用 |
-| DeepAgents+MCP+A2A+Skills 超级多智能体 | 慕课网 | [链接](https://coding.imooc.com/class/993.html) | — | [链接](https://jimikt.com/course/ec262d30) | — | — | ✅ 目录吻合 | 几米标题：DeepAgents+MCP+A2A+Skills超级多智能体全流程实战；章节命中 15/154：5-8 langchain+typescript快速实现大模型调用.mp4、6-6 ant-design-pro项目下载和运行.mp |
-| 多 Agent+Skills+SpringAI 自主决策智能体 | 慕课网 | [链接](https://coding.imooc.com/class/981.html) | — | [链接](https://jimikt.com/course/9232e15c) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：多 Agent+Skills+SpringAI 构建自主决策智能体；章节命中 1/135：9-1 AgentScope搭建工程化的分布式Agent协同.mp4 |
+| Harness & Hermes 多智能体开发特训营 | 慕课网 | [链接](https://class.imooc.com/sale/hagent) | — | [链接](https://jimikt.com/course/3642f9cb) | [1](https://linux.do/t/topic/3187534)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/5ea1beb43ddf) | ⚠️ 已找到课程，目录未确认 | 几米标题：【Harness&Hermes】多智能体开发特训营；章节命中 4/54：1-1 第1章 多智能体开发特训营--课程概述及学习安排、2-1 第1章 多模态多智能体前置基础串讲，了解Harness与Hermes |
+| AI Agent 企业应用全能实战 | 慕课网 | [链接](https://coding.imooc.com/class/986.html) | — | [链接](https://jimikt.com/course/33894501) | [1](https://linux.do/t/topic/2855345)<br>[2](https://linux.do/t/topic/2865339)（目录吻合） | [1](https://pan.quark.cn/s/8e1337d9cf1c)<br>[2](https://pan.quark.cn/s/0a2977271ff4) | ⚠️ 已找到课程，目录未确认 | 几米标题：AI Agent 企业应用全能实战；目录未命中 |
+| MCP+A2A 商业级多Agent全栈应用 | 慕课网 | [链接](https://coding.imooc.com/class/955.html) | — | [链接](https://jimikt.com/course/ec445663) | [1](https://linux.do/t/topic/1746296)（目录吻合） | [1](https://pan.quark.cn/s/c05a82b5e371) | ⚠️ 候选课程，未确认 | 几米标题：MCP+A2A 从0到1构建类Manus多Agent全栈应用 |
+| DeepAgents+MCP+A2A+Skills 超级多智能体 | 慕课网 | [链接](https://coding.imooc.com/class/993.html) | — | [链接](https://jimikt.com/course/ec262d30) | [1](https://linux.do/t/topic/2907485)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/b04dae8c6dee) | ✅ 目录吻合 | 几米标题：DeepAgents+MCP+A2A+Skills超级多智能体全流程实战；章节命中 15/154：5-8 langchain+typescript快速实现大模型调用.mp4、6-6 ant-design-pro项目下载和运行.mp |
+| 多 Agent+Skills+SpringAI 自主决策智能体 | 慕课网 | [链接](https://coding.imooc.com/class/981.html) | — | [链接](https://jimikt.com/course/9232e15c) | [1](https://linux.do/t/topic/2748038)（标题吻合，目录未展示） | [1](https://pan.quark.cn/s/6fd5c54ddb0a) | ⚠️ 已找到课程，目录未确认 | 几米标题：多 Agent+Skills+SpringAI 构建自主决策智能体；章节命中 1/135：9-1 AgentScope搭建工程化的分布式Agent协同.mp4 |
 | Java 转 AI：生产级 AI Agent 开发 | 慕课网 | [链接](https://coding.imooc.com/class/980.html) | — | [链接](https://jimikt.com/course/eba99df6) | — | — | ⚠️ 低相似候选，未确认 | 几米标题：Java Agent基础篇；目录未命中 |
 | Agent Loop + Graph Engineer 工程化实战 | 慕课网 | [链接](https://coding.imooc.com/classindex.html?cid=1024) | — | — | — | — | ❌ 未检索到（未核验） | 未检索到同名课程 |
-| LLM 开发工程师入行实战 | 慕课网 | [链接](https://coding.imooc.com/class/972.html) | — | [链接](https://jimikt.com/course/1d33fdc1) | — | — | ⚠️ 候选课程，未确认 | 几米标题：LLM开发工程师入行实战--从0到1开发轻量化私有大模型 |
+| LLM 开发工程师入行实战 | 慕课网 | [链接](https://coding.imooc.com/class/972.html) | — | [链接](https://jimikt.com/course/1d33fdc1) | [1](https://linux.do/t/topic/3188360)（目录吻合） | [1](https://pan.quark.cn/s/950f07f018c6) | ⚠️ 候选课程，未确认 | 几米标题：LLM开发工程师入行实战--从0到1开发轻量化私有大模型 |
 | AI 智能体从入门到高级（Coze 版） | 慕课网 | [链接](https://coding.imooc.com/class/936.html) | — | [链接](https://jimikt.com/course/0583d2be) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：AI 智能体从入门到高级（Coze版）；目录未命中 |
-| AI Agent 股票异动风控机器人 | 慕课网 | [链接](https://coding.imooc.com/class/982.html) | — | [链接](https://jimikt.com/course/c73ba3b5) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：AI Agent股票异动风控机器人实战（支持美股+A股）；目录未命中 |
+| AI Agent 股票异动风控机器人 | 慕课网 | [链接](https://coding.imooc.com/class/982.html) | — | [链接](https://jimikt.com/course/c73ba3b5) | [1](https://linux.do/t/topic/2611544)（目录吻合） | [1](https://pan.quark.cn/s/99494cd6f76d) | ⚠️ 已找到课程，目录未确认 | 几米标题：AI Agent股票异动风控机器人实战（支持美股+A股）；目录未命中 |
 | Java+AI 全栈开发工程师 | 慕课网 | [链接](https://class.imooc.com/sale/javaaifullstack) | — | [链接](https://jimikt.com/course/f994eb58) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：Java+AI全栈开发工程师；目录未命中 |
 | JEV 决策大模型实战 | 慕课网 | [链接](https://coding.imooc.com/class/1045.html) | — | [链接](https://jimikt.com/course/d1664173) | — | — | ⚠️ 候选课程，未确认 | 几米标题：JEV 决策大模型实战，让 AI 从会聊天到能决策 |
 | AI 大模型全栈工程师 V12 | 图灵 | — | [链接](https://www.processon.com/view/link/6989daf1a555e7047cfb3fb8) | [链接](https://jimikt.com/course/404df9a6) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：全“薪”AI大模型全栈工程师；目录未命中 |
@@ -87,7 +87,7 @@
 | AI 大模型应用开发实战训练营 | 知乎知学堂 | — | — | [链接](https://jimikt.com/course/f7770893) | — | — | ⚠️ 候选课程，未确认 | 几米标题：AI 大模型应用开发实战营 新版 |
 | FDE 前沿部署工程师实战课 | 知乎知学堂 | — | [链接](https://my.feishu.cn/wiki/DYgZw1hdVirMNUkqNoPcO8KHnvf) | [链接](https://jimikt.com/course/0835250a) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：FDE前沿部署工程师实战课；目录未命中 |
 | AI 应用与智能体开发【尊享版】 | 黑马博学谷 | [链接](https://www.boxuegu.com/coursePage/?subject=aiagent&pageType=0) | — | [链接](https://jimikt.com/course/d87ec681) | — | — | ⚠️ 低相似候选，未确认 | 几米标题：AI 智能体从0到1开发实战（Dify版）；目录未命中 |
-| AI 大模型应用开发训练营第 8 期 | 黑马博学谷 | — | — | [链接](https://jimikt.com/course/c6c07bdc) | — | — | ⚠️ 候选课程，未确认 | 几米标题：AI大模型应用与开发3期训练营 |
+| AI 大模型应用开发训练营第 8 期 | 黑马博学谷 | — | — | [链接](https://jimikt.com/course/c6c07bdc) | [1](https://linux.do/t/topic/2981943)（标题相近，目录未展示） | [1](https://pan.quark.cn/s/e7408d2c57d7) | ⚠️ 候选课程，未确认 | 几米标题：AI大模型应用与开发3期训练营 |
 | AI 大模型开发 Python 线下就业班 | 黑马博学谷 | [链接](https://ai.itheima.com/itheima/aizly.html?hm-yd-course) | — | — | — | — | ❌ 未检索到（未核验） | 未检索到同名课程 |
 | AI Agent 智能体全路径课程 | 百战程序员 | [链接](https://www.itbaizhan.com/agent-syllabus.html) | — | [链接](https://jimikt.com/course/80e4a3d3) | — | — | ⚠️ 候选课程，未确认 | 几米标题：AI Agent智能体实战课 |
 | 职场智能体赋能训练营 | 百战程序员 | [链接](https://www.itbaizhan.com/stages/id/59) | — | [链接](https://jimikt.com/course/4a2fcfc5) | — | — | ⚠️ 已找到课程，目录未确认 | 几米标题：AI职场智能体赋能训练营；目录未命中 |
@@ -199,7 +199,7 @@
 
 ## 四、几米课堂核对说明
 
-> **linux.do 网盘**：记录 **6** 门（目录吻合 **2** 门，标题吻合/目录未展示 **4** 门）。  
+> **linux.do 网盘**：记录 **19** 门（目录吻合 **8** 门，标题吻合/目录未展示 **11** 门）。  
 - **检索**：以课程名称调用 `jimikt.com` 搜索接口，取同名或高相似课程，再读取该站课程目录。
 - **目录比对**：把几米目录的章节标题与官网详情页正文、大纲页文字做章节级匹配；官网大纲为图片/PDF、无法提取文字时，重合度会偏低。
 - **目录吻合**：课程名高度一致，且几米目录的一级/二级章节与官网正文/大纲有足够重合；15 门极客时间主课另做人工逐门复核。
